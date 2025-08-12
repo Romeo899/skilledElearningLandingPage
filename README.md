@@ -25,7 +25,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/Romeo899/skilledElearningLandingPage)
+- Solution URL: [frontend mentor link](https://www.frontendmentor.io/solutions/skilled-elearning-landing-page-Y9kdVN_jOS)
 - Live Site URL: [Skilled Elearning Landing Page Live link](https://skilledelearninglandingpagerc.netlify.app/)
 
 ### Built with
