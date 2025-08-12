@@ -20,13 +20,13 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![](./screenshot.png)
 
 
 ### Links
 
-- Solution URL: [Add solution URL here]()
-- Live Site URL: [Add live site URL here]()
+- Solution URL: [Add solution URL here](https://github.com/Romeo899/skilledElearningLandingPage)
+- Live Site URL: [Skilled Elearning Landing Page Live link](https://skilledelearninglandingpagerc.netlify.app/)
 
 ### Built with
 
